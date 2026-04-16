@@ -8,13 +8,13 @@
 - [ ] Custom Server JAR Support  
 - [*] Auto Java version detection  
 - [*] Compatibility validation  
-- [ ] Bedrock Server Hosting Support  
+- [*] Bedrock Server Hosting Support  
 - [ ] Change The Manual Playit Integration to Fully Automated System Via Becoming A Playit Partner , so user no longer have to login with Playit , no manual tunnel Creation 
 - [ ] Change The Download Priority In Java Runtime Downloader To Java 25 To Java 8
-- [ ] Bedrock ↔ Java Crossplay  
-  - [ ] Integrate Geyser  
-  - [ ] Integrate Floodgate  
-  - [ ] One-click enable toggle  
+- [*] Bedrock ↔ Java Crossplay  
+  - [*] Integrate Geyser  
+  - [*] Integrate Floodgate  
+  - [*] One-click enable toggle  
 - [ ] Mobile Remote Control  
   - [ ] Start / Stop server  
   - [ ] Live console access  
