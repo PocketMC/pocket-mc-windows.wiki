@@ -46,9 +46,6 @@
   - [ ] Detect config issues  
   - [ ] Auto-suggest fixes  
   - [ ] Repair common errors  
-- [ ] Version Management System  
-  - [ ] Switch Minecraft versions  
-  - [ ] Compatibility handling  
 - [ ] Setup Wizard (First-Time Experience)  
   - [ ] Quick server creation  
   - [ ] Pre-configured templates  
@@ -56,7 +53,7 @@
 - [ ] Background Service Mode  
   - [ ] Run server without app open  
   - [ ] Auto-start on system boot  
-- [ ] Advanced AI Insights  
-  - [ ] Player behavior analysis  
-  - [ ] Event summarization  
-  - [ ] Smart recommendations  
+- [*] Advanced AI Insights  
+  - [*] Player behavior analysis  
+  - [*] Event summarization  
+  - [*] Smart recommendations  
