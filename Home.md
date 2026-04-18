@@ -44,7 +44,7 @@
   - [ ] Player activity tracking  
 - [ ] One-Click “Fix My Server” Tool  
   - [ ] Detect config issues  
-  - [ ] Auto-suggest fixes  
+  - [*] Auto-suggest fixes  
   - [ ] Repair common errors  
 - [ ] Setup Wizard (First-Time Experience)  
   - [ ] Quick server creation  
