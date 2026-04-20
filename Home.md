@@ -18,21 +18,18 @@
   - [*] One-click enable toggle  
 - [ ] Mobile Remote Control  
   - [ ] Start / Stop server  
-  - [ ] Live console access  
-  - [ ] Player management  
+  - [ ] Player management
 - [ ] Advanced Discord Integration  
   - [ ] Chat relay (Minecraft ↔ Discord)  
   - [ ] Console logs sync  
   - [ ] Admin alerts (crash, high usage)  
-  - [ ] Execute commands from Discord  
 - [ ] Performance Optimizer  
   - [ ] Auto JVM flag tuning  
   - [ ] RAM optimization  
   - [ ] CPU-aware configuration  
-- [ ] AI Based Server Analitics 
-  - [ ] Key events timeline  
-  - [ ] Player activity insights  
-  - [ ] Unusual behavior detection  
+- [*] AI Based Server Analitics 
+  - [*] Key events timeline  
+  - [*] Player activity insights  
 - [ ] Cloud Backups (Google Drive)  
 - [*] Scheduled backups  
 - [*] One-click restore  
