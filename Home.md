@@ -19,6 +19,7 @@
 - [ ] Mobile Remote Control  
   - [ ] Start / Stop server  
   - [ ] Player management
+  - [ ] Web Dashboard 
 - [ ] Advanced Discord Integration  
   - [ ] Chat relay (Minecraft ↔ Discord)  
   - [ ] Console logs sync  
