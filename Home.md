@@ -6,6 +6,7 @@
 - [*] Improve layout consistency  
 - [ ] Reduce clicks for key actions  
 - [ ] Custom Server JAR Support  
+- [ ] Auto Sleep (Your server sleeps when no players are online to take up fewer resources and when someone joins the server wakes back up)
 - [*] Auto Java version detection  
 - [*] Compatibility validation  
 - [*] Bedrock Server Hosting Support  
