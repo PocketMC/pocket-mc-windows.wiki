@@ -7,7 +7,8 @@
 - [ ] Reduce clicks for key actions  
 - [ ] Custom Server JAR Support  
 - [ ] Auto Sleep (Your server sleeps when no players are online to take up fewer resources and when someone joins the server wakes back up)
-- [*] Auto Java version detection  
+- [*] Auto Java version detection
+- [ ] Auto server startup (When someone joins a server that’s offline with this feature enabled the server starts and has the player on a screen saying server is starting up
 - [*] Compatibility validation  
 - [*] Bedrock Server Hosting Support  
 - [ ] Version Update Fetures On Existing Server Instance, Graceful version Update
