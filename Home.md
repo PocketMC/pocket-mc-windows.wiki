@@ -33,7 +33,7 @@
 - [*] AI Based Server Analitics 
   - [*] Key events timeline  
   - [*] Player activity insights  
-- [ ] Cloud Backups (Google Drive) (If other cloud services can work, add those)  
+- [*] Cloud Backups (Google Drive) (If other cloud services can work, add those)  
 - [*] Scheduled backups  
 - [*] One-click restore  
 - [ ] Backup versioning  
