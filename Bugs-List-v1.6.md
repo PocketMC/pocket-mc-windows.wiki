@@ -1,4 +1,4 @@
 ## BUGS LIST 1.6
-1. No popup for creating new tunnel
-2. No option to manually create a new tunnel without having to have one auto made while starting a Minecraft server
-3. No option to completely turn off playit.gg
+
+2. add Option To Create Tunnel From Tunnel Page Manualy , Fully Customisable 
+4. Conver all Default Windows Warning Dialog BOx To Windows Native Wpf dialogue Box
