@@ -4,3 +4,4 @@
 2. When We Delete Runtime And Refresh The Java Runtime Page It Status Again Changes To Installed Even If It Not Installed 
 3. Make Neo Forge/forge/ pocketmine. To beta In Instance Create 
 4. Playit Cli Is Not Downloading On Veryfirst App Start 
+5. In Tunnel Page If Any Created Tunnel Is Not Allocated Adress The Adress Bar Should show Tunnel Limit Reached for ( tunnel Type ) insted Of Blank Space 
