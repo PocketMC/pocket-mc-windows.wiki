@@ -12,7 +12,7 @@
 - [*] Compatibility validation  
 - [*] Bedrock Server Hosting Support  
 - [ ] Version Update Fetures On Existing Server Instance, Graceful version Update
-- [ ] Change The Manual Playit Integration to Fully Automated System Via Becoming A Playit Partner , so user no longer have to login with Playit , no manual tunnel Creation 
+- [*] Change The Manual Playit Integration to Fully Automated System Via Becoming A Playit Partner , so user no longer have to login with Playit , no manual tunnel Creation 
 - [ ] Change The Download Priority In Java Runtime Downloader To Java 25 To Java 8
 - [*] Bedrock ↔ Java Crossplay  
   - [*] Integrate Geyser  
