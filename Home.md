@@ -4,6 +4,7 @@
 - [*] Full UI/UX Refactor  
 - [*] Fix navigation flow issues  
 - [*] Improve layout consistency  
+- [ ] add Agent connect Page just after root Directory page As A initial setup
 - [ ] Reduce clicks for key actions  
 - [ ] Custom Server JAR Support  
 - [ ] Support for Bedrock mods using a marketplace with cursforges api
