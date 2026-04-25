@@ -34,15 +34,14 @@
 - [*] AI Based Server Analitics 
   - [*] Key events timeline  
   - [*] Player activity insights  
-- [*] Cloud Backups (Google Drive) (If other cloud services can work, add those)  
+- [ ] Cloud Backups (Google Drive) (If other cloud services can work, add those)  
 - [*] Scheduled backups  
 - [*] One-click restore  
 - [ ] Backup versioning  
-- [ ] Local Network Discovery (mDNS / Bonjour)  
+- [*] Local Network Discovery (mDNS / Bonjour)  
 - [ ] Server Analytics Dashboard  
   - [ ] TPS monitoring  
-  - [ ] RAM / CPU usage graphs  
-  - [ ] Player activity tracking  
+  - [ ] RAM / CPU usage graphs
 - [ ] One-Click “Fix My Server” Tool  
   - [ ] Detect config issues  
   - [*] Auto-suggest fixes  
@@ -53,7 +52,6 @@
   - [ ] Beginner-friendly flow  
 - [ ] Background Service Mode  
   - [ ] Run server without app open  
-  - [ ] Auto-start on system boot  
 - [*] Advanced AI Insights  
   - [*] Player behavior analysis  
   - [*] Event summarization  
