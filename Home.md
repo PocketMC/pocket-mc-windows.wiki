@@ -56,3 +56,4 @@
   - [*] Player behavior analysis  
   - [*] Event summarization  
   - [*] Smart recommendations  
+- [ ] Better error handling and better alerts
