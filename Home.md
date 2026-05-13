@@ -4,11 +4,10 @@
 - [*] Full UI/UX Refactor  
 - [*] Fix navigation flow issues  
 - [*] Improve layout consistency  
-- [ ] add Agent connect Page just after root Directory page As A initial setup
+- [*] add Agent connect Page just after root Directory page As A initial setup
 - [ ] Reduce clicks for key actions  
 - [ ] Custom Server JAR Support  
 - [ ] Support for Bedrock mods using a marketplace with cursforges api
-- [ ] Auto Sleep (Your server sleeps when no players are online to take up fewer resources and when someone joins the server wakes back up)
 - [*] Auto Java version detection
 - [*] Compatibility validation  
 - [*] Bedrock Server Hosting Support  
