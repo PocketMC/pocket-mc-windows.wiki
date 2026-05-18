@@ -1,1 +1,1 @@
-## BUGS LIST 1.6
+## BUGS LIST 1.7
