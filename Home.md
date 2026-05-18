@@ -115,19 +115,19 @@ Status guide:
   - [x] Mistral AI
   - [x] Groq
 
----
-
-## 🟡 In progress / partial
-
 ### Backups
 
 - [x] Native Google Drive backup integration
 - [x] Native Dropbox backup integration
 - [x] Native OneDrive backup integration
 - [x] External sync-folder backup replication
-- [ ] Backup versioning UI
-- [ ] Backup metadata/history viewer
-- [ ] Backup health warnings
+- [x] Backup versioning UI
+- [x] Backup metadata/history viewer
+- [x] Backup health warnings
+
+---
+
+## 🟡 In progress / partial
 
 ### Server analytics dashboard
 
