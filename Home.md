@@ -159,6 +159,34 @@ Status guide:
 - [ ] Version compatibility warnings before install
 - [ ] Installed content update checker
 
+### Reduce clicks for key actions
+
+- [ ] One-click start from dashboard
+- [ ] One-click backup from dashboard
+- [x] One-click open console
+- [x] One-click copy public address
+- [x] Quick action menu on instance cards
+- [ ] Keyboard shortcuts for common actions
+
+### Java runtime downloader improvements
+
+- [x] Change runtime provisioning priority from Java 8 → 25 to Java 25 → 8 if preferred
+- [ ] Download only required Java version by default
+- [x] Optional “install all runtimes” button
+- [ ] Runtime repair button
+- [x] Runtime uninstall button
+- [x] Better progress UI for large runtime downloads
+
+### Error handling and alerts
+
+- [x] Better user-facing error messages
+- [x] Structured error codes
+- [x] “Copy error report” button
+- [x] Better crash alerts
+- [ ] Better tunnel failure alerts
+- [ ] Better marketplace/API failure alerts
+- [ ] Clear next-step suggestions for every major failure
+
 ---
 
 ## ⏳ Planned
@@ -195,34 +223,6 @@ Status guide:
 - [ ] Recommended RAM defaults
 - [ ] Recommended port defaults
 - [ ] Optional Playit setup during onboarding
-
-### Reduce clicks for key actions
-
-- [ ] One-click start from dashboard
-- [ ] One-click backup from dashboard
-- [ ] One-click open console
-- [ ] One-click copy public address
-- [ ] Quick action menu on instance cards
-- [ ] Keyboard shortcuts for common actions
-
-### Java runtime downloader improvements
-
-- [ ] Change runtime provisioning priority from Java 8 → 25 to Java 25 → 8 if preferred
-- [ ] Download only required Java version by default
-- [ ] Optional “install all runtimes” button
-- [ ] Runtime repair button
-- [ ] Runtime uninstall button
-- [ ] Better progress UI for large runtime downloads
-
-### Error handling and alerts
-
-- [ ] Better user-facing error messages
-- [ ] Structured error codes
-- [ ] “Copy error report” button
-- [ ] Better crash alerts
-- [ ] Better tunnel failure alerts
-- [ ] Better marketplace/API failure alerts
-- [ ] Clear next-step suggestions for every major failure
 
 ---
 
