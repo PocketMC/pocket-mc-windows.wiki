@@ -160,11 +160,11 @@ PocketMC’s goal is simple:
 
 - [x] Local Bedrock add-on installation
 - [ ] Bedrock add-on marketplace browsing through CurseForge where supported
-- [ ] Better plugin/mod dependency handling
-- [ ] Safer uninstall flow for mods/plugins/add-ons
+- [x] Better plugin/mod dependency handling
+- [x] Safer uninstall flow for mods/plugins/add-ons
 - [ ] Modpack import improvements
-- [ ] Version compatibility warnings before install
-- [ ] Installed content update checker
+- [x] Version compatibility warnings before install
+- [x] Installed content update checker
 - [ ] Pre-install backup prompt for risky changes
 
 ## Reduce clicks for key actions
@@ -180,7 +180,7 @@ PocketMC’s goal is simple:
 ## Java runtime downloader improvements
 
 - [x] Change runtime provisioning priority from Java 8 → 25 to Java 25 → 8 when preferred
-- [ ] Download only the required Java version by default
+- [x] Download only the required Java version by default
 - [x] Optional “install all runtimes” button
 - [ ] Runtime repair button
 - [x] Runtime uninstall button
@@ -193,8 +193,8 @@ PocketMC’s goal is simple:
 - [x] Structured error codes
 - [x] “Copy error report” button
 - [x] Better crash alerts
-- [ ] Better tunnel failure alerts
-- [ ] Better marketplace/API failure alerts
+- [x] Better tunnel failure alerts
+- [x] Better marketplace/API failure alerts
 - [ ] Clear next-step suggestions for every major failure
 - [ ] “Open related settings” action from error dialogs
 
@@ -233,14 +233,14 @@ Goal: make sharing a server with friends stupidly simple, because apparently “
 
 ## Server instance upgrades
 
-- [ ] Graceful version update flow for existing server instances
-- [ ] Pre-update backup requirement
-- [ ] Compatibility check before updating
+- [x] Graceful version update flow for existing server instances
+- [x] Pre-update backup requirement
+- [x] Compatibility check before updating
 - [ ] Rollback to previous server version
 - [ ] Update changelog preview
-- [ ] Update Java runtime if the new Minecraft version needs it
-- [ ] Warn about plugins/mods that may break after update
-- [ ] Warn about world format upgrades
+- [x] Update Java runtime if the new Minecraft version needs it
+- [x] Warn about plugins/mods that may break after update
+- [x] Warn about world format upgrades
 - [ ] Keep previous server artifact until update is verified
 
 ## Custom server support
