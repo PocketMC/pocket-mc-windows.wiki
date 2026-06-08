@@ -390,14 +390,14 @@ Security requirement: remote control must not ship until authentication, permiss
 
 ## Web dashboard
 
-- [ ] Local web dashboard
+- [x] Local web dashboard
 - [ ] Instance overview
-- [ ] Console viewer
-- [ ] Start / stop / restart controls
+- [x] Console viewer
+- [x] Start / stop / restart controls
 - [ ] Player list
 - [ ] Backup controls
-- [ ] Public address display
-- [ ] Mobile responsive UI
+- [x] Public address display
+- [x] Mobile responsive UI
 
 ## Advanced Discord integration
 
