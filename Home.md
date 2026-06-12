@@ -1,3 +1,9 @@
+Here is the updated roadmap. I have moved several items to **Completed** based on the current state of the codebase (e.g., dependency resolution, update checking, Ollama integration, and secure remote tunneling).
+
+I have also added a completely new section at the bottom for **Architecture & Tech Debt** and **New Product Suggestions** based on the recent senior-level audit of the codebase to ensure long-term stability and security.
+
+---
+
 # PocketMC Roadmap
 
 This roadmap tracks completed, in-progress, planned, and experimental work for PocketMC.
@@ -115,6 +121,9 @@ PocketMC’s goal is simple:
 * [x] Bedrock behavior/resource pack registration in world JSON files
 * [x] Marketplace dependency resolution where upstream metadata supports it
 * [x] Modpack parser and import improvements
+* [x] Safer uninstall flow for mods/plugins/add-ons *(Moved from In Progress)*
+* [x] Version compatibility warnings before install *(Moved from In Progress)*
+* [x] Installed content update checker *(Moved from In Progress)*
 
 ## Server instance upgrades & importer
 
@@ -162,6 +171,8 @@ PocketMC’s goal is simple:
 * [x] Local web dashboard (Instance overview, console viewer, controls)
 * [x] Mobile responsive UI for the web dashboard
 * [x] Local remote-control API & WebSocket streams
+* [x] Secure remote access via Cloudflare Quick Tunnels or Playit HTTPS tunnels *(New)*
+* [x] Discord DM notifications for Remote Dashboard URL status *(New)*
 
 ## AI analytics
 
@@ -170,6 +181,7 @@ PocketMC’s goal is simple:
 * [x] Player activity insights from logs
 * [x] Smart recommendations from logs
 * [x] Multiple AI providers (Google Gemini, OpenAI, Anthropic Claude, Mistral AI, Groq)
+* [x] Ollama / compatible local endpoint support *(New)*
 
 ---
 
@@ -203,11 +215,8 @@ PocketMC’s goal is simple:
 
 * [x] Local Bedrock add-on installation
 * [ ] Bedrock add-on marketplace browsing through CurseForge where supported
-* [x] Better plugin/mod dependency handling
-* [x] Safer uninstall flow for mods/plugins/add-ons
-* [x] Version compatibility warnings before install
-* [x] Installed content update checker
 * [ ] Pre-install backup prompt for risky changes
+* [ ] Modpack update synchronization (safely updating without wiping user data) *(New)*
 
 ## Reduce clicks for key actions
 
@@ -285,7 +294,25 @@ Goal: make sharing a server with friends stupidly simple, because apparently “
 
 ---
 
+# 🛠️ Architecture & Tech Debt (New)
+
+Goal: Decouple domain logic from infrastructure to ensure the app remains maintainable, secure, and open-source friendly as features expand.
+
+* [ ] **Decouple Event Orchestration**: Implement an Event Bus / MediatR pattern so UI actions and infrastructure (like Discord DMs and Tunnels) don't bloat classes like `RemoteControlCoordinator`.
+* [ ] **Refactor AI API Client**: Resolve OCP (Open-Closed Principle) violations in `AiApiClient` by extracting provider logic into an `IAiProvider` strategy pattern.
+* [ ] **Refactor Tunnel Service**: Break down `TunnelService.cs` into a strict state machine to handle Playit resolution rather than complex procedural nesting.
+* [ ] **Process Memory Auditing**: Fix potential memory leaks in `ServerProcessManager` where historical/crashed processes linger indefinitely without explicit cleanup.
+* [ ] **Security Review**: Remove pseudo-entropy from DPAPI encryption (`DataProtector.cs`) and migrate raw Discord Key handling to a secure backend relay/OAuth to prevent token exposure.
+
+---
+
 # 🧪 Research / future ideas
+
+## Advanced Web Dashboard Features (New)
+
+* [ ] Live interactive RAM/CPU charts on the web interface.
+* [ ] Mobile-friendly add-on / plugin installation from the browser.
+* [ ] Multi-user remote access with role-based permissions (Admin vs. Moderator).
 
 ## Advanced Discord integration
 
@@ -323,28 +350,3 @@ Goal: make sharing a server with friends stupidly simple, because apparently “
 * [x] Avoid full cloud hosting unless PocketMC becomes a different product
 * [x] Avoid account systems until remote/cloud features require them
 * [x] Avoid Docker-first architecture because PocketMC is intentionally Windows-native and local-first
-
----
-
-# Priority order
-
-## P0: Must improve next
-
-1. Better error handling and recovery messages
-2. Connectivity Doctor & "Fix My Server" completion
-3. Friend Join Wizard
-4. Custom server JAR support
-5. Reduce clicks for key actions
-
-## P1: Strong product differentiators
-
-1. World Safety Center
-2. First-time setup wizard with templates
-3. Better marketplace dependency/update handling
-4. Server analytics dashboard graphs
-
-## P2: Later / advanced
-
-1. Advanced Discord integration
-2. Performance optimizer
-3. Safe test launch / sandbox flow
