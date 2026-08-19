@@ -4,16 +4,16 @@ This roadmap tracks completed capabilities, active work, and planned milestones 
 
 ---
 
-## 🎯 Project Mission
+## Project Mission
 
-> **Make local Minecraft server hosting on Windows effortless, safe, and friend-ready without terminals, manual port forwarding, Java version nightmares, or cloud hosting lock-in.**
+> Make local Minecraft server hosting on Windows effortless, safe, and friend-ready without terminals, manual port forwarding, Java version issues, or cloud hosting lock-in.
 
 ---
 
-## ✅ Completed Milestones
+## Completed Milestones
 
-### 🏗️ App Foundation & UI Polish
-- [x] Native WPF (.NET 8) desktop shell using modern `Wpf.Ui` styling.
+### App Foundation & UI Polish
+- [x] Native WPF (.NET 8) desktop shell using modern Wpf.Ui styling.
 - [x] Windows 11 Mica, Acrylic, and custom Wallpaper Blur themes.
 - [x] Custom accent colors and personalized backgrounds.
 - [x] System tray integration, start-minimized mode, and Windows boot startup.
@@ -21,7 +21,7 @@ This roadmap tracks completed capabilities, active work, and planned milestones 
 - [x] Seamless per-user packaging and updates via Velopack.
 - [x] Single-instance enforcement with custom URI (`pocketmc://`) deep linking.
 
-### 🎮 Server Lifecycle & Runtimes
+### Server Lifecycle & Runtimes
 - [x] Multi-flavor Java support: Vanilla, Paper (PaperMC v3 API), Fabric, Forge, NeoForge.
 - [x] Bedrock Dedicated Server (BDS) & PocketMine-MP hosting.
 - [x] App-managed Adoptium Java runtimes (Java 8, 11, 17, 21, and 25).
@@ -31,14 +31,14 @@ This roadmap tracks completed capabilities, active work, and planned milestones 
 - [x] Safe Minecraft version updates with pre-update snapshots and one-click rollback.
 - [x] Instance import (existing folders) and export (portable `.zip`).
 
-### 🌐 Networking, Cross-Play & Tunnels
+### Networking, Cross-Play & Tunnels
 - [x] Built-in Playit.gg agent management and automatic tunnel provisioning.
 - [x] Interactive Ports Map with real-time port conflict detection.
 - [x] One-click Geyser & Floodgate cross-play integration with auto port patching.
 - [x] Simple Voice Chat auto-detection and Playit UDP tunnel synchronization.
 - [x] Built-in Windows UWP loopback isolation fix (`CheckNetIsolation.exe`).
 
-### 💾 Content, Backups & Cloud Sync
+### Content, Backups & Cloud Sync
 - [x] Modrinth and CurseForge in-app marketplace browsers.
 - [x] `.mrpack` (Modrinth) and Forge/NeoForge modpack imports.
 - [x] Bedrock `.mcpack`, `.mcaddon`, and `.zip` add-on ingestion.
@@ -48,7 +48,7 @@ This roadmap tracks completed capabilities, active work, and planned milestones 
 - [x] Off-site cloud replication: Google Drive (proxy fallback), Dropbox (PKCE), OneDrive (Graph).
 - [x] Safe multi-stage restore pipeline.
 
-### 📱 Remote Control & AI
+### Remote Control & AI
 - [x] Embedded ASP.NET Core web dashboard with light/dark themes.
 - [x] Real-time WebSocket console streaming and remote command execution.
 - [x] Cloudflare Quick Tunnels and Playit HTTPS tunnel support for public web access.
@@ -59,7 +59,7 @@ This roadmap tracks completed capabilities, active work, and planned milestones 
 
 ---
 
-## 🟡 In Progress / Polish
+## In Progress & Polish
 
 - [ ] **Real-time Performance Graphs**: Interactive CPU, RAM, and TPS historical usage charts on dashboard cards.
 - [ ] **Modpack Auto-Sync**: Differential updates for installed modpacks without overwriting custom server configs.
@@ -67,25 +67,25 @@ This roadmap tracks completed capabilities, active work, and planned milestones 
 
 ---
 
-## ⏳ Planned Features
+## Planned Features
 
-### 🧙 Friend Join Wizard
+### Friend Join Wizard
 - Dedicated "Share Server" modal generating clear, copyable join instructions for friends.
 - One-click copy for Java address, Bedrock address, LAN address, and public Playit tunnel.
 - Dynamic QR code generation for quick mobile Bedrock server addition.
 - Preflight validation ensuring ports and tunnels are online before generating the invite.
 
-### ⚡ Performance Optimizer
+### Performance Optimizer
 - Automated JVM garbage collection flag tuning based on available RAM and server type (Aikar's Flags).
 - Simulation distance and view distance optimization suggestions for Paper/Purpur servers.
 
-### 🌐 Advanced Remote Dashboard
+### Advanced Remote Dashboard
 - Multi-user permission profiles (Owner vs. Moderator roles).
-- In-browser mod/plugin management.
+- In-browser mod and plugin management.
 
 ---
 
-## 🚫 Out of Scope / Non-Goals
+## Out of Scope & Non-Goals
 
 - **Full Cloud Hosting**: PocketMC will remain local-first. We do not provide proprietary cloud VPS hosting.
 - **Client Launcher**: PocketMC is strictly a server management platform, not a Minecraft game client launcher.

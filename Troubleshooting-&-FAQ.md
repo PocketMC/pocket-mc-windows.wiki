@@ -4,27 +4,27 @@ This page addresses common questions and solutions for issues you might encounte
 
 ---
 
-## ❓ Frequently Asked Questions
+## Frequently Asked Questions
 
 ### Q: Does PocketMC host my servers in the cloud?
-**A:** No. PocketMC is a **local-first** Windows application. Your servers, worlds, and files run entirely on your local machine using your CPU, RAM, and storage. Remote access and Playit.gg tunnels simply expose your local server securely over the internet.
+**A:** No. PocketMC is a local-first Windows application. Your servers, worlds, and files run entirely on your local machine using your CPU, RAM, and storage. Remote access and Playit.gg tunnels expose your local server securely over the internet.
 
 ### Q: Do I need to install Java manually?
-**A:** No! PocketMC includes automated Adoptium Java provisioning for Java 8, 11, 17, 21, and 25. It automatically detects the required Java version for your selected Minecraft version.
+**A:** No. PocketMC includes automated Adoptium Java provisioning for Java 8, 11, 17, 21, and 25. It automatically detects the required Java version for your selected Minecraft version.
 
 ### Q: Can my friends join if they are on mobile or console?
-**A:** Yes! When creating a Java server (Paper or Fabric), enable **Bedrock Cross-Play (Geyser & Floodgate)**. PocketMC will configure the Bedrock bridge automatically so mobile, console, and Bedrock PC players can join.
+**A:** Yes. When creating a Java server (Paper or Fabric), enable **Bedrock Cross-Play (Geyser & Floodgate)**. PocketMC will configure the Bedrock bridge automatically so mobile, console, and Bedrock PC players can join.
 
 ---
 
-## 🛠️ Troubleshooting Common Issues
+## Troubleshooting Common Issues
 
 ### 1. "Port 25565 is already in use"
 - **Cause:** Another Minecraft server, background Java process, or service is using the port.
 - **Solution:** 
   1. Open the **Ports Map** page in PocketMC to identify active bindings.
   2. If a background orphaned server is running, use PocketMC's **Kill Server** option.
-  3. Alternatively, change the server's port in **Server Settings > Gameplay & Network** to another number (e.g. `25566`).
+  3. Alternatively, change the server's port in **Server Settings > Gameplay & Network** to another number (e.g., `25566`).
 
 ### 2. Bedrock players on the same PC cannot connect ("Unable to connect")
 - **Cause:** Windows UWP network isolation blocks Minecraft Bedrock from accessing `127.0.0.1`.
@@ -43,8 +43,8 @@ This page addresses common questions and solutions for issues you might encounte
 
 ---
 
-## 💬 Getting Further Help
+## Getting Further Help
 
 If you encounter an issue not covered here:
-- **Discord Support**: Join our active community on [Discord](https://discord.gg/wJHJy64sR4) for live help.
+- **Discord Support**: Join our community on [Discord](https://discord.gg/wJHJy64sR4) for live help.
 - **Report a Bug**: Submit an issue on the [PocketMC GitHub Issues](https://github.com/PocketMC/pocket-mc-windows/issues) page with your generated diagnostic bundle.

@@ -1,10 +1,10 @@
 # Architecture & Developer Guide
 
-PocketMC Windows is engineered following strict **Clean Architecture** principles across 5 production projects and 5 dedicated test projects in .NET 8.
+PocketMC Windows is engineered following Clean Architecture principles across 5 production projects and 5 dedicated test projects in .NET 8.
 
 ---
 
-## 🏛️ Clean Architecture Layers
+## Clean Architecture Layers
 
 ```mermaid
 graph TD
@@ -27,7 +27,7 @@ graph TD
 
 | Project | Responsibility | Dependencies |
 |---|---|---|
-| **`PocketMC.Domain`** | Enterprise business models, enums, value objects, path traversal validators (`PathSafety`), and archive extraction contracts (`SafeZipExtractor`). | *Zero external dependencies. Completely UI-agnostic.* |
+| **`PocketMC.Domain`** | Enterprise business models, enums, value objects, path traversal validators (`PathSafety`), and archive extraction contracts (`SafeZipExtractor`). | Zero external dependencies. Completely UI-agnostic. |
 | **`PocketMC.Application`** | Core business workflows, service contracts (`ILlmProviderFactory`, `IGeyserDetector`, `IProcessManager`), and policy validators (`ModpackOverridePolicy`, `MarketplaceDownloadPolicy`). | `PocketMC.Domain` |
 | **`PocketMC.Infrastructure`** | Concrete external implementations: Adoptium Java provisioning, Cloud backups (Google Drive, Dropbox, OneDrive), AI clients, server process managers, port diagnostic probes, DPAPI encryption, and telemetry. | `PocketMC.Application`, `PocketMC.Domain` |
 | **`PocketMC.RemoteControl`** | Embedded ASP.NET Core web server, REST API endpoints, WebSocket live console streaming, pairing authorization, rate limiting, and tunnel providers. | `PocketMC.Application`, `PocketMC.Domain`, `PocketMC.Infrastructure` |
@@ -35,7 +35,7 @@ graph TD
 
 ---
 
-## 📦 Dependency & Build Standards
+## Dependency & Build Standards
 
 - **Central Package Management (CPM)**: Package versions are strictly controlled in `Directory.Packages.props`. Individual `.csproj` files must never contain `<Version>` tags on `<PackageReference>`.
 - **Single Source of Truth (`pocketmc.yml`)**: Version numbers, release channels, backend proxy endpoints, and community URLs are loaded dynamically from `pocketmc.yml`.
@@ -43,11 +43,11 @@ graph TD
 
 ---
 
-## 🧪 Testing Architecture
+## Testing Architecture
 
-Tests strictly mirror the production layers using **xUnit** and **Moq**:
+Tests mirror production layers using **xUnit** and **Moq**:
 
-- **`PocketMC.Domain.Tests`**: Pure unit tests for path validation, checksum algorithms, and domain models.
+- **`PocketMC.Domain.Tests`**: Unit tests for path validation, checksum algorithms, and domain models.
 - **`PocketMC.Application.Tests`**: Tests use case workflows and security policies with mocked dependencies.
 - **`PocketMC.Infrastructure.Tests`**: Tests backup pipelines, OAuth flows, Adoptium provisioning, and port probes using isolated fixtures (`PortReliabilityTestWorkspace`, `TestSourceFileResolver`).
 - **`PocketMC.RemoteControl.Tests`**: Tests ASP.NET Core endpoints, authentication middleware, and WebSocket streaming.
@@ -59,12 +59,12 @@ Test Pass Rate: 100% (680 / 680 active tests passing)
 
 ---
 
-## 🛠️ Building & Running Locally
+## Building & Running Locally
 
 ### Prerequisites
 - Windows 10 (1809+) or Windows 11
 - [.NET 8.0 SDK](https://dotnet.microsoft.com/download/dotnet/8.0)
-- Visual Studio 2022 (with *.NET desktop development* workload) or JetBrains Rider
+- Visual Studio 2022 (with .NET desktop development workload) or JetBrains Rider
 
 ### Build Commands
 

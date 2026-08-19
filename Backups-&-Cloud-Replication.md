@@ -1,21 +1,21 @@
 # Backups, Cloud Sync & Safe Restore
 
-Backups in PocketMC are designed to protect your worlds and server configurations from corruption, accidental deletions, or failed updates.
+Backups in PocketMC protect your worlds and server configurations from corruption, accidental deletions, and failed updates.
 
 ---
 
-## 🔒 Locked-File Tolerant Backup Engine
+## Locked-File Tolerant Backup Engine
 
 Traditional backup utilities fail or crash when attempting to copy Minecraft world files while the server is running because files like `session.lock` or active chunk region files are locked by the Java process.
 
 PocketMC's custom backup engine:
 1. **Flushes World State First**: Sends an RCON `save-all` sync command (or console fallback) to ensure world chunks are committed to disk.
-2. **Skips Ephemeral Process Locks**: Safely isolates and skips transient lockfiles (`session.lock`) without aborting the backup.
-3. **SHA-256 Checksum Calculation**: Calculates a cryptographic checksum for each created backup archive and writes rich metadata into `backup-manifest.json` (trigger type, timestamp, server type, Minecraft version, and size deltas).
+2. **Skips Ephemeral Process Locks**: Isolates and skips transient lockfiles (`session.lock`) without aborting the backup.
+3. **SHA-256 Checksum Calculation**: Calculates a cryptographic checksum for each created backup archive and writes metadata into `backup-manifest.json` (trigger type, timestamp, server type, Minecraft version, and size deltas).
 
 ---
 
-## ⏱️ Backup Types & Schedules
+## Backup Types & Schedules
 
 - **Manual Backups**: Triggered with one click from the Dashboard or Backups tab.
 - **Scheduled Backups**: Set hourly, daily, or custom cron intervals.
@@ -24,9 +24,9 @@ PocketMC's custom backup engine:
 
 ---
 
-## ☁️ Cloud Backup Providers
+## Cloud Backup Providers
 
-PocketMC supports seamless off-site replication to major cloud storage providers:
+PocketMC supports off-site replication to major cloud storage providers:
 
 | Provider | Authentication Flow | Storage & Features |
 |---|---|---|
@@ -35,16 +35,16 @@ PocketMC supports seamless off-site replication to major cloud storage providers
 | **OneDrive** | Microsoft Graph OAuth Flow | Direct sync with DPAPI token encryption. |
 
 > [!NOTE]
-> **Token Security**: All OAuth tokens and refresh credentials stored locally on your machine are encrypted using Windows Data Protection API (**DPAPI**).
+> **Token Security**: All OAuth tokens and refresh credentials stored locally on your machine are encrypted using the Windows Data Protection API (DPAPI).
 
 ---
 
-## 🛡️ Safe Restore Pipeline
+## Safe Restore Pipeline
 
 Restoring a world backup is a critical operation. PocketMC implements a multi-stage restore pipeline:
 
-1. **Server Offline Guard**: Restores are strictly blocked if the target server is running to prevent catastrophic race conditions.
+1. **Server Offline Guard**: Restores are blocked if the target server is running to prevent race conditions.
 2. **Current State Snapshot**: PocketMC creates a safety snapshot of the existing world folder before overwriting it.
-3. **Integrity Validation**: Verifies the backup archive's SHA-256 hash and validates ZIP structure.
+3. **Integrity Validation**: Verifies the backup archive SHA-256 hash and validates ZIP structure.
 4. **Staging & Extraction**: Extracts files into an isolated staging directory, verifying that no path escapes the instance folder.
 5. **Atomic Promotion & Rollback**: Moves restored files into place. If any failure occurs, the safety snapshot is immediately rolled back.
